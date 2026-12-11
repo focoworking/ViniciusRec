@@ -44,6 +44,14 @@ Cercano, breve, alegre, profundo, cotidiano. **Prohibido**: sermones, clichés m
 4. **AQUÍ LA VIDA ES MEJOR** — comunidad: momentos compartidos con permiso.
 5. **Temporada emocional (deck)** — Reconocer (nov) · Acompañar (dic) · Reconstruir (ene) · Conectar (feb). 13 semanas, 39 videos.
 
+### Propuesta en evaluación: AQUÍ, AHORA (2026-12-11)
+Serie musical: una canción, un lugar real, una toma única con sonido directo, y la hora exacta. Abre con un sello rojo de 2 s (LUGAR + HH:MM · CIUDAD, Anton negro sobre `#FF3500`) y cierra con "Escúchala completa".
+- Capas: *Aquí, ahora* (semanal, descubrimiento) · *¿Dónde canto?* (quincenal, comunidad) · *Después del Ruido* (mensual, emocional).
+- Semana tipo: 4 piezas, 3 con música en primer plano.
+- Pieza héroe: 31 dic, 23:59 → 00:00 en una sola toma.
+- Decisión pendiente: piloto de 3 tomas antes del 18 dic; criterio: 2 de 3 superan la retención media de la cuenta.
+- Presentación: https://claude.ai/artifact/4pc2CdpEb67dZsFVSAqc8W
+
 ## 7. Reglas innegociables
 - No usar como hechos cifras, fechas, testimonios ni logros de mockups.
 - Temas sensibles (soledad, duelo, suicidio): guía OMS para medios, revisión profesional externa, recursos de ayuda verificados, **sin CTA comercial, retargeting ni segmentación por vulnerabilidad**. Nunca explotar búsquedas de crisis.
@@ -72,3 +80,4 @@ Skill maestro: `.claude/skills/modo-focow-vinicius/SKILL.md`.
 ## 10. Registro de cambios
 - 2026-12-11: creación de memoria, equipo y skill a partir del brief y el deck.
 - 2026-12-11: paleta única rojo/negro/blanco aprobada; cálida descartada. Hashtag funcional `#HereAndNow`. Piezas de diciembre en `campanas/2026-12_acompanar/`.
+- 2026-12-11: nueva propuesta AQUÍ, AHORA (música primero) en evaluación; ver §6.
