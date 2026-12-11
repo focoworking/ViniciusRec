@@ -1,8 +1,10 @@
 ---
-name: modo-focow-vinicius
-description: Estándar maestro para crear cualquier pieza de VINÍCIUS · HERE & NOW (video, carrusel, foto, copy, campaña). Úsalo cuando se pida una pieza, guion, campaña, calendario o revisión para el artista VINÍCIUS.
+name: agencia
+description: AGENCIA FOCOw (antes Modo FOCOw). Estándar maestro para crear cualquier pieza de VINÍCIUS · HERE & NOW (video, carrusel, foto, copy, campaña). Úsalo cuando se pida una pieza, guion, campaña, calendario o revisión para el artista VINÍCIUS.
 ---
-# MODO FOCOW VINICIUS
+# AGENCIA FOCOw · VINÍCIUS
+
+La agencia es el equipo completo: dirección creativa, producción audiovisual, estrategia digital, redacción, QA y **Oportunidades Miami** (`oportunidades-miami`).
 
 Lee `CLAUDE.md` (memoria principal) antes de empezar.
 
@@ -11,7 +13,7 @@ Tema · campaña · país/mercado · plataforma/formato · fecha · intención (
 Si falta la canción asociada o la fecha, pídela o márcala como supuesto.
 
 ## Proceso
-1. **Investigar**: contexto de los últimos 14 días y local; verificar fuentes.
+1. **Investigar**: contexto de los últimos 14 días y local; verificar fuentes. Revisar `agencia/oportunidades/RADAR_MIAMI.md` por oportunidades vigentes.
 2. **Identificar**: necesidad humana, una emoción, una intención, un segmento.
 3. **Concepto** (`director-creativo`): idea en una frase + dirección de arte.
 4. **Narrar** (`redactor-creativo`): 3 hooks, guion y caption en español.

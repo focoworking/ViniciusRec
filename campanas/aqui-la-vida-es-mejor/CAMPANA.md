@@ -10,7 +10,9 @@ Estado: **V01 · para aprobación creativa y del artista**
 
 **Principio rector (2026-12-11):** el fan es el protagonista y se adueña de la campaña. VINÍCIUS es el referente que escucha, canta y une. Su música es la banda sonora de cada historia: así la comunidad crece y la canción suena en cada aporte.
 
-Todos tenemos un lugar donde la vida se siente mejor: el café de las 7, la ventana del bus, la cocina cuando alguien canta mal. Casi nunca lo contamos. VINÍCIUS invita a compartirlo, va a cantar ahí y, con los momentos de todos, escribe una canción.
+Todos tenemos un lugar donde la vida se siente mejor: el café de las 7, la ventana del bus, la cocina cuando alguien canta mal. Casi nunca lo contamos. VINÍCIUS invita a compartirlo, le pone su voz y, con los momentos de todos, escribe una canción.
+
+**Construcción 100 % digital (2026-12-11):** todavía no hay shows. Todo sucede en redes y en la web; lo presencial se limita a grabar en lugares de Miami, sin público convocado.
 
 ## 2. Qué fusiona
 | Viene de | Se convierte en |
@@ -30,7 +32,7 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 | Paso | Qué hace la gente | Qué hace VINÍCIUS |
 |---|---|---|
 | **01 · ¿DÓNDE ES TU AQUÍ?** | Comparte su lugar favorito en video **con el sonido oficial de VINÍCIUS** (Reels/TikTok) y `#AquiLaVidaEsMejor`, o en el sticker "Añade el tuyo". Cada video hace sonar la canción. | Abre la cadena con su propio aquí y responde a los aportes. |
-| **02 · TU AQUÍ, EN SU VOZ** | Aparece primero: su lugar se convierte en escenario. | Va a cantar ahí en una toma única. Si está lejos: **Dúo de lugares** (ver §4). |
+| **02 · TU AQUÍ, EN SU VOZ** | Aparece primero: su lugar se convierte en escenario. | Canta sobre ese lugar en **Dúo de lugares** (formato por defecto, ver §4). Si el aquí está en Miami y es accesible, puede grabar ahí en toma única, sin público ni show. |
 | **03 · TU FRASE, NUESTRA CANCIÓN** | Completa la frase "Aquí la vida es mejor cuando…" y aporta sus videos. | Compone la canción con esas frases, en abierto. El **videoclip oficial se monta solo con videos de la comunidad**. Estreno el 28 feb con créditos. |
 
 **Recompensa**: que tu momento sea cantado, que tu frase esté en la letra y que tu nombre esté en los créditos. Sin premios ni sorteos: es una selección editorial, así que no hacen falta bases legales.
@@ -78,7 +80,7 @@ La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("
 |---|---|---|---|
 | **INVITAR** | 14–31 dic | Que la gente entienda y participe | Manifiesto + primera cadena de aportes |
 | **IR** | 1–31 ene | Demostrar que la promesa es real | 4 VINÍCIUS va / Dúos + apertura de frases (12 ene) |
-| **CANTAR JUNTOS** | 1–28 feb | Convertir la comunidad en canción | Así nace semanal · estreno + encuentro el 28 feb |
+| **CANTAR JUNTOS** | 1–28 feb | Convertir la comunidad en canción | Así nace semanal · estreno digital + videoclip de la comunidad el 28 feb |
 
 ### Semana tipo (desde el 4 de enero)
 | Día | Pieza |
@@ -129,7 +131,7 @@ De 5 a 8 aportes de la comunidad, todos con permiso escrito. **Si hay menos de 5
 Toma única de una canción en casa, cálida y sin producción (si aparece la familia, con consentimiento). Caption: "Mi aquí de esta noche. ¿Cuál es el tuyo?" Una sola mención a la canción.
 
 ### D7 · Lun 28 dic · VINÍCIUS VA #1
-El primer lugar de la comunidad: presencial si se puede llegar, y si no, en Dúo de lugares. Sello con "Propuesto por @usuario" (con permiso). Antes de publicar, se avisa a la persona para que sea la primera en compartirlo.
+El primer lugar de la comunidad, en Dúo de lugares (o grabado en el sitio si está en Miami). Sello con "Propuesto por @usuario" (con permiso). Antes de publicar, se avisa a la persona para que sea la primera en compartirlo.
 
 ### D8 · Jue 31 dic · 23:59 → 00:00 (pieza principal)
 VINÍCIUS empieza a cantar a las 23:59 en su aquí de fin de año y, a mitad del coro, el sello cambia en vivo a `00:00 · 2027`. Cierre en tarjeta roja: **TODAVÍA HAY VIDA POR VIVIR.** + "En 2027 escribimos una canción con tus momentos." Se publica a las 00:05 y, opcionalmente, se transmite en vivo por IG.
@@ -139,8 +141,8 @@ VINÍCIUS empieza a cantar a las 23:59 en su aquí de fin de año y, a mitad del
 ## 7. Enero y febrero (resumen)
 - **12 ene · apertura de frases**: caja de stories y post con la pregunta "Aquí la vida es mejor cuando…". Las respuestas son la materia prima de la letra.
 - **Ene**: 4 VINÍCIUS va / Dúos (lunes) · 4 Su aquí (miércoles) · desde el 16, Así nace (viernes).
-- **Feb**: Así nace semanal con la letra en construcción y cada frase acreditada · encuesta para elegir el lugar del encuentro.
-- **28 feb · estreno**: la canción "Aquí la vida es mejor" en vivo y en toma única, en el lugar elegido por la comunidad, con transmisión en vivo. La versión de estudio sale después si no llega a tiempo, lo cual es realista: componer y producir en 6 semanas es ajustado.
+- **Feb**: Así nace semanal con la letra en construcción y cada frase acreditada · encuesta para elegir el aquí que aparece en la portada del sencillo.
+- **28 feb · estreno digital**: estreno de YouTube (Premiere) del videoclip hecho con los videos de la comunidad + IG Live de VINÍCIUS cantándola en su aquí, en toma única. Sin evento presencial. La versión de estudio sale después si no llega a tiempo: componer y producir en 6 semanas es ajustado.
 - **Web** viniciusrec.com/aqui-la-vida-es-mejor:
   - **Mapa de los aquís**: los lugares cantados y compartidos.
   - Videos de la campaña.
