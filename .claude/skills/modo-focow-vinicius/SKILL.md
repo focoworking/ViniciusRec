@@ -14,7 +14,7 @@ Si falta la canción asociada o la fecha, pídela o márcala como supuesto.
 1. **Investigar**: contexto de los últimos 14 días y local; verificar fuentes.
 2. **Identificar**: necesidad humana, una emoción, una intención, un segmento.
 3. **Concepto** (`director-creativo`): idea en una frase + dirección de arte.
-4. **Narrar** (`redactor-creativo`): 3 hooks, guion/caption ES y EN adaptado.
+4. **Narrar** (`redactor-creativo`): 3 hooks, guion y caption en español.
 5. **Producir** (`productor-audiovisual`): guion técnico, shot list, plan, derivados.
 6. **Distribuir** (`estratega-digital`): canal, horario, metadatos, keywords, pauta si aplica.
 7. **Revisar** (`qa-marca`): checklist completo; temas sensibles → revisión profesional.
@@ -24,12 +24,12 @@ Si falta la canción asociada o la fecha, pídela o márcala como supuesto.
 1. Ficha: ID / campaña / objetivo / audiencia / canal / formato / mensaje / hook / CTA / activos / responsable / fecha / derechos / estado / KPI.
 2. Concepto + dirección de arte.
 3. Guion (imagen | audio | tiempo) o diseño por slides.
-4. Captions ES/EN + keywords + `#HereAndNow`.
+4. Caption en español + keywords + `#AquiLaVidaEsMejor #VINICIUS`.
 5. Plan de producción y entregables con naming `AAAAMMDD_CAMPANA_CANAL_FORMATO_V01`.
 6. Veredicto QA y riesgos.
 
 ## Guardrails
 - Música primero. Sin personaje fabricado. Sin cifras o logros inventados.
 - Foto íntegra, sin retoque facial ni IA generativa sobre el artista.
-- Contenido sensible: sin CTA comercial, retargeting ni segmentación por vulnerabilidad.
+- Enfoque positivo, todo en español. Permiso escrito antes de publicar a cualquier persona de la comunidad.
 - Actualiza `CLAUDE.md` §8 y §10 si surge una decisión o estilo nuevo.

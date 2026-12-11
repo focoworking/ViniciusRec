@@ -1,3 +1,5 @@
+> **ARCHIVADO 2026-12-11** — Superado por la campaña única AQUÍ LA VIDA ES MEJOR (`campanas/aqui-la-vida-es-mejor/CAMPANA.md`). Se conserva solo como referencia.
+
 # VINÍCIUS · HERE & NOW — Piezas de diciembre 2026
 **Etapa: ACOMPAÑAR** · 7 dic 2026 – 3 ene 2027 · Paleta: Rojo `#FF3500` · Negro `#101113` · Blanco `#FFFFFF`
 Estado: **V01 · borrador para aprobación creativa y del artista**
