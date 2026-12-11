@@ -11,13 +11,13 @@ Marca personal musical reconocible y comercial **sin fabricar un personaje**. **
 - **Idioma (decisión 2026-12-11): todo el contenido en español.** "HERE & NOW" se mantiene solo como nombre de marca y firma visual `here&now`.
 - Audiencia (hipótesis): 18–40, hispanohablantes. Mercados prioridad 1: EE. UU. hispano, México, Ecuador, Colombia. Prioridad 2: España, Argentina, Chile, Perú.
 
-## 2. Campaña única vigente: AQUÍ LA VIDA ES MEJOR (14 dic 2026 – 28 feb 2027)
-Documento completo: `campanas/aqui-la-vida-es-mejor/CAMPANA.md` · Presentación: https://claude.ai/artifact/HRGvreuro1pJZdEu2kRoEr
+## 2. Campaña única vigente: LA VIDA ES MEJOR, AQUÍ (14 dic 2026 – 28 feb 2027)
+Documento completo: `campanas/la-vida-es-mejor-aqui/CAMPANA.md` · Presentación: https://claude.ai/artifact/HRGvreuro1pJZdEu2kRoEr
 - **Promesa**: *Tú eres la historia. Él pone la música.* El **fan es el protagonista** y dueño de la campaña; VINÍCIUS es el referente que escucha, canta y une. Su música es la banda sonora de cada aporte (sonido oficial en Reels/TikTok).
-- **Mecánica en 3 pasos**: 1) **¿Dónde es tu aquí?** (video de tu lugar con el sonido oficial + `#AquiLaVidaEsMejor` o sticker "Añade el tuyo") · 2) **Tu aquí, en su voz** (Dúo de lugares por defecto; grabación en el sitio solo en Miami; el fan aparece primero) · 3) **Tu frase, nuestra canción** (frases de fans = letra; videoclip oficial hecho con videos de la comunidad; estreno digital 28 feb: YouTube Premiere + IG Live).
+- **Mecánica en 3 pasos**: 1) **¿Dónde es tu aquí?** (video de tu lugar con el sonido oficial + `#LaVidaEsMejorAqui` o sticker "Añade el tuyo") · 2) **Tu aquí, en su voz** (Dúo de lugares por defecto; grabación en el sitio solo en Miami; el fan aparece primero) · 3) **Tu frase, nuestra canción** (frases de fans = letra; videoclip oficial hecho con videos de la comunidad; estreno digital 28 feb: YouTube Premiere + IG Live).
 - **Fases**: DIC Invitar · ENE Ir · FEB Cantar juntos.
 - **Dispositivo visual**: sello rojo de 2 s → `LUGAR · HH:MM · CIUDAD` (Anton negro sobre `#FF3500`), opcional "Propuesto por @usuario" con permiso.
-- Hashtag único: `#AquiLaVidaEsMejor` (sin tilde para no partir la búsqueda) + `#VINICIUS`.
+- Hashtag único: `#LaVidaEsMejorAqui` (sin tilde para no partir la búsqueda) + `#VINICIUS`.
 - Integra: filosofía Here & Now, toma única "Aquí, ahora", "¿Dónde canto?", Behind the song (→ serie *Así nace*), KHLOE (si se lanza, entra como canción de toma única), manifiesto "Todavía hay vida por vivir" (cierre positivo).
 - **Superado y archivado**: temporada emocional del deck, piezas de "Acompañar" (`campanas/2026-12_acompanar/`), propuesta "Aquí, ahora" como campaña separada (ahora es el paso 2).
 
@@ -82,7 +82,8 @@ El conjunto se llama **AGENCIA** (antes "Modo FOCOw"). Skill maestro: `.claude/s
 - 2026-12-11: creación de memoria, equipo y skill a partir del brief y el deck.
 - 2026-12-11: paleta única rojo/negro/blanco; cálida descartada.
 - 2026-12-11: propuesta "Aquí, ahora" (música primero).
+- 2026-12-11: campaña renombrada a **LA VIDA ES MEJOR, AQUÍ** (portada: "¡La vida es mejor, aquí!"), hashtag `#LaVidaEsMejorAqui`, frase de letra "La vida es mejor cuando…".
 - 2026-12-11: "Modo FOCOw" pasa a llamarse **AGENCIA**; nuevo departamento Oportunidades Miami; campaña ajustada a construcción digital (sin shows).
 - 2026-12-11: tono de invitación sin imperativos (técnicas de comunicación persuasiva ética).
 - 2026-12-11: fan protagonista, VINÍCIUS referente; sonido oficial y videoclip de la comunidad.
-- 2026-12-11: **giro**: todo en español, enfoque 100 % positivo, una sola campaña de comunidad: AQUÍ LA VIDA ES MEJOR. Temporada emocional y piezas de "Acompañar" archivadas.
+- 2026-12-11: **giro**: todo en español, enfoque 100 % positivo, una sola campaña de comunidad: LA VIDA ES MEJOR, AQUÍ. Temporada emocional y piezas de "Acompañar" archivadas.

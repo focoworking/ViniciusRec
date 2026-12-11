@@ -1,4 +1,4 @@
-# AQUÍ LA VIDA ES MEJOR
+# LA VIDA ES MEJOR, AQUÍ
 **VINÍCIUS · Campaña única de comunidad · 14 dic 2026 – 28 feb 2027**
 Todo en español · Enfoque positivo · Paleta Rojo `#FF3500` · Negro `#101113` · Blanco `#FFFFFF`
 Estado: **V01 · para aprobación creativa y del artista**
@@ -18,7 +18,7 @@ Todos tenemos un lugar donde la vida se siente mejor: el café de las 7, la vent
 | Viene de | Se convierte en |
 |---|---|
 | Filosofía Here & Now (presencia, alegría) | El tema: la vida buena pasa aquí y ahora |
-| Campaña 04 "Aquí la vida es mejor" | El nombre y la pregunta a la comunidad |
+| Campaña 04 del brief ("Aquí la vida es mejor") | El nombre y la pregunta a la comunidad |
 | Toma única "Aquí, ahora" + sello lugar/hora | Paso 2: **VINÍCIUS va** |
 | "¿Dónde canto?" | Paso 1: **¿Dónde es tu aquí?** |
 | Behind the song | Serie **Así nace**: la composición de la canción colectiva |
@@ -31,9 +31,9 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 ## 3. Mecánica: 3 pasos
 | Paso | Qué hace la gente | Qué hace VINÍCIUS |
 |---|---|---|
-| **01 · ¿DÓNDE ES TU AQUÍ?** | Comparte su lugar favorito en video **con el sonido oficial de VINÍCIUS** (Reels/TikTok) y `#AquiLaVidaEsMejor`, o en el sticker "Añade el tuyo". Cada video hace sonar la canción. | Abre la cadena con su propio aquí y responde a los aportes. |
+| **01 · ¿DÓNDE ES TU AQUÍ?** | Comparte su lugar favorito en video **con el sonido oficial de VINÍCIUS** (Reels/TikTok) y `#LaVidaEsMejorAqui`, o en el sticker "Añade el tuyo". Cada video hace sonar la canción. | Abre la cadena con su propio aquí y responde a los aportes. |
 | **02 · TU AQUÍ, EN SU VOZ** | Aparece primero: su lugar se convierte en escenario. | Canta sobre ese lugar en **Dúo de lugares** (formato por defecto, ver §4). Si el aquí está en Miami y es accesible, puede grabar ahí en toma única, sin público ni show. |
-| **03 · TU FRASE, NUESTRA CANCIÓN** | Completa la frase "Aquí la vida es mejor cuando…" y aporta sus videos. | Compone la canción con esas frases, en abierto. El **videoclip oficial se monta solo con videos de la comunidad**. Estreno el 28 feb con créditos. |
+| **03 · TU FRASE, NUESTRA CANCIÓN** | Completa la frase "La vida es mejor cuando…" y aporta sus videos. | Compone la canción con esas frases, en abierto. El **videoclip oficial se monta solo con videos de la comunidad**. Estreno el 28 feb con créditos. |
 
 **Recompensa**: que tu momento sea cantado, que tu frase esté en la letra y que tu nombre esté en los créditos. Sin premios ni sorteos: es una selección editorial, así que no hacen falta bases legales.
 
@@ -45,10 +45,10 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 | **Dúo de lugares** | Para aportes de otros países: pantalla dividida con el video que manda la persona de su lugar (arriba) y VINÍCIUS cantando en el suyo (abajo). Sello doble: `QUITO 18:20 / MIAMI 18:20`. | 45–55 s · 9:16 |
 | **Su aquí** | Carrusel con 5–8 aportes de la comunidad, con permiso. La foto original va intacta, con el sello abajo. | 4:5 |
 | **Así nace** | VINÍCIUS al piano o la guitarra prueba frases de la comunidad en la letra. | 30–60 s · 9:16 |
-| **Stories diarias** | Sticker "Añade el tuyo", respuestas, encuestas ("¿Dónde voy esta semana?"), caja "Aquí la vida es mejor cuando…". | — |
+| **Stories diarias** | Sticker "Añade el tuyo", respuestas, encuestas ("¿Dónde voy esta semana?"), caja "La vida es mejor cuando…". | — |
 
 ### Sonido oficial
-Antes del 14 dic, subir a Instagram y TikTok un fragmento de 30 s de `[CANCIÓN A]` como audio oficial ("VINÍCIUS · Aquí la vida es mejor"). Todo el contenido de la campaña lo usa, para que los fans lo reutilicen.
+Antes del 14 dic, subir a Instagram y TikTok un fragmento de 30 s de `[CANCIÓN A]` como audio oficial ("VINÍCIUS · La vida es mejor, aquí"). Todo el contenido de la campaña lo usa, para que los fans lo reutilicen.
 
 ## 4b. Lenguaje de invitación (nunca imperativo)
 La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("comparte", "graba", "escribe", "escucha", "sígueme"). El único texto imperativo admitido es el nombre nativo del sticker de Instagram ("Añade el tuyo"), que no se puede cambiar.
@@ -57,7 +57,7 @@ La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("
 |---|---|---|
 | Pregunta abierta | En lugar de pedir, se pregunta | "¿Cuál es tu aquí?" |
 | Presuposición | Se da por hecho que la persona ya tiene un aquí y que va a pasar | "Cuando tu lugar suene en mi voz, vas a reconocerlo." |
-| Nosotros inclusivo | La campaña es de todos | "Los aquís se están juntando en #AquiLaVidaEsMejor." |
+| Nosotros inclusivo | La campaña es de todos | "Los aquís se están juntando en #LaVidaEsMejorAqui." |
 | Proyección a futuro | Se muestra lo que puede pasar | "Tu frase podría estar en la canción." |
 | Modelado | VINÍCIUS muestra el suyo primero, sin pedir nada | Carrusel "Mi aquí" |
 | Bucle abierto | Se genera curiosidad por lo que viene | "El lunes cantamos en un lugar que alguien nos contó." |
@@ -67,7 +67,7 @@ La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("
 | Antes (imperativo) | Ahora (invitación) |
 |---|---|
 | Comparte tu aquí | ¿Cuál es tu aquí? |
-| Usa el hashtag | Los aquís se están juntando en #AquiLaVidaEsMejor |
+| Usa el hashtag | Los aquís se están juntando en #LaVidaEsMejorAqui |
 | Cuéntame dónde es tu aquí. Voy a ir a cantarlo. | Tu lugar también tiene una canción. Me encantaría ir a cantarla. |
 | Escúchala completa | La versión completa vive en el link de la bio |
 | Escríbelo abajo | Hay frases que solo tú puedes escribir |
@@ -94,20 +94,20 @@ La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("
 
 ## 6. Diciembre pieza por pieza
 
-### D1 · Lun 14 dic · MANIFIESTO "AQUÍ LA VIDA ES MEJOR"
+### D1 · Lun 14 dic · MANIFIESTO "LA VIDA ES MEJOR, AQUÍ"
 - **ID**: `20261214_AQUIVIDA_IG_REEL916_V01` (+ TikTok, YT Shorts, FB; 16:9 y 4:5)
 - **Objetivo**: alcance y comprensión de la mecánica · **Audio**: `[CANCIÓN A]` (luminosa)
 - **KPI**: compartidos/alcance · aportes con hashtag en 72 h
 
 | Tiempo | Imagen | VO (VINÍCIUS) |
 |---|---|---|
-| 0–3 | Sello rojo: `CAFÉ DE LA ESQUINA · 07:02 · MIAMI` → VINÍCIUS con un café, sonríe a cámara. | "Aquí la vida es mejor." |
+| 0–3 | Sello rojo: `CAFÉ DE LA ESQUINA · 07:02 · MIAMI` → VINÍCIUS con un café, sonríe a cámara. | "La vida es mejor, aquí." |
 | 3–15 | Tomas reales y cortas, cada una con su sello: ventana del bus, cocina con alguien cantando mal, parque con un balón. | "En el café de siempre. En la ventana del bus. En la cocina cuando alguien canta mal." |
 | 15–25 | VINÍCIUS toma la guitarra en uno de esos lugares y canta un fragmento en directo. | "No hace falta irse lejos. Pasa aquí. Pasa ahora." |
-| 25–35 | Tarjeta roja: **¿CUÁL ES TU AQUÍ?** + `#AquiLaVidaEsMejor` | "Tu lugar también tiene una canción. Me encantaría ir a cantarla." |
+| 25–35 | Tarjeta roja: **¿CUÁL ES TU AQUÍ?** + `#LaVidaEsMejorAqui` | "Tu lugar también tiene una canción. Me encantaría ir a cantarla." |
 
-**Caption**: Hay un lugar donde la vida se siente mejor, y seguro ya estás pensando en el tuyo 📍 Los aquís se están juntando en #AquiLaVidaEsMejor. Cuando tu lugar suene en mi voz, vas a reconocerlo. Y con todos esos momentos nace una canción. #VINICIUS
-**Hooks para test**: A) "Aquí la vida es mejor." con el sello · B) "Dime tu lugar favorito y voy a cantar ahí." · C) arranca directo con el fragmento cantado.
+**Caption**: Hay un lugar donde la vida se siente mejor, y seguro ya estás pensando en el tuyo 📍 Los aquís se están juntando en #LaVidaEsMejorAqui. Cuando tu lugar suene en mi voz, vas a reconocerlo. Y con todos esos momentos nace una canción. #VINICIUS
+**Hooks para test**: A) "La vida es mejor, aquí." con el sello · B) "Dime tu lugar favorito y voy a cantar ahí." · C) arranca directo con el fragmento cantado.
 
 ### D2 · Mar 15 dic · STORIES "AÑADE EL TUYO"
 - **Story 1**: plantilla con el sello rojo y la pregunta **MI AQUÍ 📍** como sticker "Añade el tuyo". VINÍCIUS sube primero su foto `[REAL]`.
@@ -119,7 +119,7 @@ La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("
 |---|---|
 | 1 (rojo) | **MI AQUÍ** · por VINÍCIUS |
 | 2–5 | 4 lugares reales del artista `[REAL]`, cada foto con sello y una línea manuscrita (por qué) |
-| 6 (rojo) | **¿Y EL TUYO?** · Los aquís se juntan en #AquiLaVidaEsMejor |
+| 6 (rojo) | **¿Y EL TUYO?** · Los aquís se juntan en #LaVidaEsMejorAqui |
 
 ### D4 · Vie 18 dic · VINÍCIUS VA #0 · "EL PRIMERO ES MÍO"
 Toma única en el lugar favorito del artista, para mostrar qué pasará con los lugares de la gente. Sello: `[LUGAR] · [HORA] · [CIUDAD]`. Cierre: "El próximo podría ser el tuyo." **KPI**: retención completa · clics a la canción.
@@ -139,17 +139,17 @@ VINÍCIUS empieza a cantar a las 23:59 en su aquí de fin de año y, a mitad del
 ---
 
 ## 7. Enero y febrero (resumen)
-- **12 ene · apertura de frases**: caja de stories y post con la pregunta "Aquí la vida es mejor cuando…". Las respuestas son la materia prima de la letra.
+- **12 ene · apertura de frases**: caja de stories y post con la pregunta "La vida es mejor cuando…". Las respuestas son la materia prima de la letra.
 - **Ene**: 4 VINÍCIUS va / Dúos (lunes) · 4 Su aquí (miércoles) · desde el 16, Así nace (viernes).
 - **Feb**: Así nace semanal con la letra en construcción y cada frase acreditada · encuesta para elegir el aquí que aparece en la portada del sencillo.
 - **28 feb · estreno digital**: estreno de YouTube (Premiere) del videoclip hecho con los videos de la comunidad + IG Live de VINÍCIUS cantándola en su aquí, en toma única. Sin evento presencial. La versión de estudio sale después si no llega a tiempo: componer y producir en 6 semanas es ajustado.
-- **Web** viniciusrec.com/aqui-la-vida-es-mejor:
+- **Web** viniciusrec.com/la-vida-es-mejor-aqui:
   - **Mapa de los aquís**: los lugares cantados y compartidos.
   - Videos de la campaña.
   - Letra con créditos de la comunidad.
 
 ## 8. Permisos (plantilla de DM)
-> ¡Hola! Me encantó tu aquí 📍 ¿Me das permiso para compartir tu foto/video y tu usuario en mis redes y en la web de VINÍCIUS como parte de #AquiLaVidaEsMejor? Si prefieres que no salga tu usuario o el lugar exacto, dímelo. Responde **SÍ** para autorizar. ¡Gracias!
+> ¡Hola! Me encantó tu aquí 📍 ¿Me das permiso para compartir tu foto/video y tu usuario en mis redes y en la web de VINÍCIUS como parte de #LaVidaEsMejorAqui? Si prefieres que no salga tu usuario o el lugar exacto, dímelo. Responde **SÍ** para autorizar. ¡Gracias!
 
 Cada respuesta se registra en una hoja con estos campos: usuario, fecha, captura del SÍ, uso permitido y si quiere crédito. Sin menores sin tutor y sin direcciones privadas.
 

@@ -12,7 +12,7 @@ Qué buscar (en español e inglés, siempre con la fecha de hoy)
 - Convocatorias, becas y grants (Miami-Dade Cultural Affairs, fundaciones, programas para artistas emergentes).
 - Festivales y eventos comunitarios con escenarios de talento local.
 - Medios, podcasts, radios comunitarias y creadores de Miami para colaboraciones.
-- Lugares con historia que encajen con #AquiLaVidaEsMejor (cafés, parques, barrios) para Dúos o tomas.
+- Lugares con historia que encajen con #LaVidaEsMejorAqui (cafés, parques, barrios) para Dúos o tomas.
 
 Reglas
 - Cada hallazgo con fuente (URL), fecha de consulta, fecha límite y estado: `POR VERIFICAR` hasta confirmarlo en la fuente oficial.

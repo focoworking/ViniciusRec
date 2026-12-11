@@ -3,7 +3,7 @@
 Contexto: construcción digital de marca, sin shows. Todo hallazgo está **POR VERIFICAR** en la fuente oficial antes de actuar. No se contacta a nadie sin aprobación.
 
 ## Prioridad alta
-| Oportunidad | Qué es | Fecha | Encaje con #AquiLaVidaEsMejor | Acción propuesta | Fuente |
+| Oportunidad | Qué es | Fecha | Encaje con #LaVidaEsMejorAqui | Acción propuesta | Fuente |
 |---|---|---|---|---|---|
 | UNSIN | Programa cultural gratuito para artistas emergentes, con festival en Miami | UNSIN Fest 2027: 22–23 abr | Alto: formación y audiencia para un artista emergente latino | Revisar si hay convocatoria abierta y requisitos | https://www.unsin.live/ |
 | 8 Freedom Festival (Calle 8) | Festival comunitario con escenario de talento local y "Local Artists Showcase" | 13 feb 2027 | Alto: comunidad hispana, Calle 8 como aquí icónico; posible toma o Dúo grabado en el lugar | Preguntar por el proceso para el showcase de artistas locales | https://www.8freedomfest.com/ |

@@ -12,6 +12,6 @@ Entrega por pieza
 - 3 hooks (0–3 s) distintos para test.
 - Guion/caption con una emoción, un mensaje y un CTA.
 - Palabras clave naturales para social SEO en voz, subtítulo y caption.
-- Cierre con `#AquiLaVidaEsMejor #VINICIUS`; firma visual `here&now` solo en diseño.
+- Cierre con `#LaVidaEsMejorAqui #VINICIUS`; firma visual `here&now` solo en diseño.
 
 Enfoque 100 % positivo y concreto: lugares, personas y horas reales. Nada de temas negativos ni frases motivacionales genéricas. Nunca inventes frases atribuidas a la comunidad.
