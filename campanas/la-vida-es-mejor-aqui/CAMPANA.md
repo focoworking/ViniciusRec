@@ -92,7 +92,19 @@ La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("
 
 ---
 
-## 6. Diciembre pieza por pieza
+## 6. Desde hoy, pieza por pieza
+
+Calendario vivo con cuenta regresiva: https://claude.ai/artifact/2SrV9mkMRFc7SGQ7cx55tT (fuente: `experiencia/index.html`).
+
+### D-3 · Vie 11 dic (hoy) · SONIDO OFICIAL + "MI AQUÍ" EN STORIES
+Se sube el fragmento de 30 s de `[CANCIÓN A]` como sonido oficial en Instagram y TikTok. Story de VINÍCIUS: su foto real con el sello rojo (`[LUGAR] · [HORA] · MIAMI`) y la pregunta "¿Cuál es el tuyo?". Sin explicar la campaña (bucle abierto). Producción: móvil, 0 coste.
+
+### D-2 · Sáb 12 dic · RODAJE
+Manifiesto (4 lugares), fotos de "Mi aquí" y la toma #0. Si no hay rodaje el 12, el manifiesto pasa al martes 15 y el resto corre un día.
+
+### D-1 · Dom 13 dic · STORY "MAÑANA PASA ALGO"
+Un segundo del manifiesto, sin audio, con el sello. Curiosidad sin pedir nada.
+
 
 ### D1 · Lun 14 dic · MANIFIESTO "LA VIDA ES MEJOR, AQUÍ"
 - **ID**: `20261214_AQUIVIDA_IG_REEL916_V01` (+ TikTok, YT Shorts, FB; 16:9 y 4:5)

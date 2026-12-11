@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La vida es mejor, aquí</title>
+<meta name="claude:search" content="Página viva de la campaña musical La vida es mejor, aquí. Muestra un sello rojo con la hora real de quien la mira, un dúo de lugares con relojes en vivo, la mecánica en tres pasos y el calendario de publicaciones desde hoy con cuenta regresiva. Estilo póster editorial rojo, negro y blanco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&family=Caveat:wght@600&display=swap">
+<style>
+/* VOICE occasion: póster musical, alegre y directo
+   IDEA un sello de lugar y hora, como el que abre cada video de la campaña
+   PICTURE el sello gigante con TU hora real + dúo de lugares con relojes vivos
+   COLOUR rojo #FF3500 dominante, negro #101113, blanco
+   TYPE Anton (titulares) + Inter (texto) + Caveat (una línea manuscrita)
+   LAYOUT portada roja a sangre con sello; bandas negras y blancas alternas; en móvil todo en una columna */
+:root{color-scheme:light dark;--red:#FF3500;--ink:#101113;--paper:#FFFFFF;--bg:light-dark(#FFFFFF,#101113);--tx:light-dark(#101113,#FFFFFF);--soft:light-dark(#4A4B4F,#B9BABD);--line:light-dark(#E2E3E5,#2A2B2F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.08;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:28px;text-wrap:balance}
+h3{font-size:28px;margin-bottom:8px}
+p{margin:0}
+.hero{background:var(--red);color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(56px,9vw,128px);line-height:1.12}
+.hero .sub{font-size:clamp(18px,2vw,22px);margin-top:20px;max-width:30ch}
+.hand{font-family:Caveat,'Brush Script MT',cursive;font-size:clamp(30px,3.4vw,40px);line-height:1.1}
+.hero .hand{color:var(--paper);margin-top:28px}
+.stamp{background:var(--ink);color:var(--paper);padding:clamp(20px,3vw,36px);box-shadow:10px 10px 0 rgba(16,17,19,.25)}
+.stamp .place{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(40px,6vw,84px);line-height:1.05;color:var(--red)}
+.stamp .time{font-family:Anton,Impact,sans-serif;font-size:clamp(72px,12vw,168px);line-height:1;font-variant-numeric:tabular-nums}
+.stamp .city{font-weight:600;font-size:18px;margin-top:10px;color:#D9DADC}
+.stamp .note{font-size:14px;margin-top:14px;color:#B9BABD}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .soft{color:#B9BABD}
+.soft{color:var(--soft)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
+.phone{width:min(100%,340px);aspect-ratio:9/16;background:#26272B;border-radius:34px;padding:14px;display:grid;grid-template-rows:1fr 1fr;gap:10px;margin-inline:auto}
+.half{border-radius:22px;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.half.top{background:linear-gradient(160deg,#3B3C41,#2E2F33)}
+.half.bot{background:linear-gradient(160deg,#34353A,#232428)}
+.chip{background:var(--red);color:var(--ink);font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:24px;line-height:1.05;padding:8px 12px;align-self:flex-start}
+.chip small{display:block;font-family:Inter,Arial,sans-serif;font-weight:600;font-size:13px;text-transform:none;margin-top:2px}
+.half .who{font-weight:600;font-size:14px;color:#E6E6E8}
+.steps{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.step{flex:0 0 min(86%,380px);scroll-snap-align:start;background:var(--red);color:var(--ink);padding:28px;display:flex;flex-direction:column;gap:12px;min-height:300px}
+.step .n{font-family:Anton,Impact,sans-serif;font-size:72px;line-height:1;color:var(--paper)}
+.step p{font-size:17px}
+.nav{display:flex;gap:10px;margin-top:16px}
+.nav button,.btn{font:600 16px Inter,Arial,sans-serif;min-height:44px;padding:0 18px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.nav button:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:end;border-top:6px solid var(--tx);padding-top:24px;margin-bottom:36px}
+.next .big{font-family:Anton,Impact,sans-serif;font-size:clamp(72px,12vw,150px);line-height:.95;color:var(--red);white-space:nowrap}
+.next .what{font-size:clamp(20px,2.4vw,26px);font-weight:600}
+.cal{list-style:none;margin:0;padding:0}
+.cal li{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.cal .d{font-family:Anton,Impact,sans-serif;font-size:26px;text-transform:uppercase;white-space:nowrap}
+.cal .t{font-weight:600;font-size:17px}
+.cal .h{font-size:15px;color:var(--soft)}
+.cal .s{font-size:13px;font-weight:600;white-space:nowrap;padding:4px 10px;border:1.5px solid var(--line)}
+.cal li.past{opacity:.45}
+.cal li.past .s::before{content:"✓ "}
+.cal li.today{background:var(--red);color:var(--ink);padding-inline:14px;margin-inline:-14px;border-bottom:0}
+.cal li.today .h{color:var(--ink)}
+.cal li.today .s{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.cal li.opp .s{border-color:var(--red);color:var(--red)}
+.cal li.month .d{color:var(--red)}
+.clocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#2A2B2F;border:2px solid #2A2B2F}
+.clock{background:var(--ink);padding:20px}
+.clock .c{font-weight:600;font-size:15px;color:#D9DADC}
+.clock .k{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1.1;font-variant-numeric:tabular-nums}
+.clock.mine .k{color:var(--red)}
+.end{background:var(--red);color:var(--ink);text-align:left}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.end .cd{font-family:Anton,Impact,sans-serif;font-size:clamp(48px,8vw,104px);line-height:1;font-variant-numeric:tabular-nums}
+.end .hand{color:var(--paper)}
+footer{background:var(--ink);color:#B9BABD;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@keyframes tick{from{opacity:.35}to{opacity:1}}
+.colon{animation:tick 1s steps(2) infinite alternate}
+@media (prefers-reduced-motion:reduce){.colon{animation:none}}
+@media (max-width:760px){.clock{padding:14px}.clock .k{font-size:30px}.clock .c{font-size:13px}.hero .wrap,.duo,.end .wrap{grid-template-columns:minmax(0,1fr)}.next{grid-template-columns:minmax(0,1fr)}.cal li{grid-template-columns:minmax(0,1fr) auto}.cal .d{grid-column:1/-1;font-size:22px}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+<div class="wrap">
+<div>
+<h1>¡La vida es mejor, aquí!</h1>
+<p class="sub">Tú eres la historia. VINÍCIUS pone la música.</p>
+<p class="hand">¿Cuál es tu aquí?</p>
+</div>
+<div class="stamp" aria-live="polite">
+<div class="place">Tu aquí</div>
+<div class="time" id="myTime">--<span class="colon">:</span>--</div>
+<div class="city" id="myCity">Tu ciudad</div>
+<p class="note">Esta es tu hora real. Así abre cada video de la campaña: lugar y hora.</p>
+</div>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap duo">
+<div>
+<h2>Dos lugares,<br>una canción</h2>
+<p class="soft" style="font-size:18px;max-width:46ch">Arriba, el aquí de alguien de la comunidad. Abajo, VINÍCIUS cantándolo a la misma hora. Sin viajes y sin shows: cien por ciento digital, desde cualquier país.</p>
+<p class="soft" style="margin-top:16px;font-size:15px">Ejemplo ilustrativo; las horas son reales.</p>
+</div>
+<div class="phone" aria-label="Ejemplo de dúo de lugares con dos relojes en vivo">
+<div class="half top"><div class="chip" id="duoA">Quito <small>--:--</small></div><p class="who">Ventana del bus · propuesto por la comunidad</p></div>
+<div class="half bot"><div class="chip" id="duoB">Miami <small>--:--</small></div><p class="who">VINÍCIUS · toma única</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Tres pasos, tú en el centro</h2>
+<div class="steps" id="steps" tabindex="0" aria-label="Pasos de la campaña">
+<article class="step"><span class="n">1</span><h3>¿Dónde es tu aquí?</h3><p>Tu lugar favorito, en video, con el sonido oficial de VINÍCIUS. Cada aquí hace sonar la canción.</p></article>
+<article class="step"><span class="n">2</span><h3>Tu aquí, en su voz</h3><p>Tu lugar aparece primero y VINÍCIUS lo canta en dúo. Tú eres la historia; él te acompaña.</p></article>
+<article class="step"><span class="n">3</span><h3>Tu frase, nuestra canción</h3><p>“La vida es mejor cuando…” Tus frases son la letra y tus videos, el videoclip. Tu nombre, en los créditos.</p></article>
+</div>
+<div class="nav"><button type="button" id="prev" aria-label="Paso anterior">←</button><button type="button" id="nextBtn" aria-label="Paso siguiente">→</button></div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2>Desde hoy</h2>
+<div class="next"><div class="big" id="nextCount">–</div><div><p class="soft" id="nextLabel">Próxima pieza</p><p class="what" id="nextWhat"></p></div></div>
+<ol class="cal" id="cal"></ol>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+<h2>Ahora mismo, en cada aquí</h2>
+<div class="clocks" id="clocks"></div>
+</div>
+</section>
+
+<section class="band end">
+<div class="wrap">
+<div>
+<p style="font-weight:600;font-size:18px;margin-bottom:8px">Para las 00:00 de 2027 en tu aquí faltan</p>
+<div class="cd" id="ny">--</div>
+</div>
+<div>
+<p style="font-size:18px;max-width:40ch">El 31 a las 23:59 VINÍCIUS empieza a cantar y, a mitad del coro, el sello cambia a 00:00. Todavía hay vida por vivir.</p>
+<p class="hand" style="margin-top:16px">Tu momento podría ser el siguiente.</p>
+</div>
+</div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+<div class="wrap"><span>VINÍCIUS · here&amp;now · #LaVidaEsMejorAqui</span><span>Agencia FOCOw · campaña 11 dic 2026 – 28 feb 2027</span></div>
+</footer>
+
+<script>
+{
+const pad=n=>String(n).padStart(2,'0');
+const fmt=tz=>new Intl.DateTimeFormat('es',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:tz}).format(new Date());
+let myTz='America/New_York';
+try{myTz=Intl.DateTimeFormat().resolvedOptions().timeZone||myTz}catch(e){}
+const cityName=tz=>tz.split('/').pop().replace(/_/g,' ');
+const markets=[['Miami','America/New_York'],['Ciudad de México','America/Mexico_City'],['Quito','America/Guayaquil'],['Bogotá','America/Bogota'],['Madrid','Europe/Madrid'],['Buenos Aires','America/Argentina/Buenos_Aires'],['Santiago','America/Santiago'],['Lima','America/Lima']];
+const duos=[['Quito','America/Guayaquil','Ventana del bus'],['Bogotá','America/Bogota','Cancha del barrio'],['Ciudad de México','America/Mexico_City','Mercado del domingo'],['Lima','America/Lima','Malecón al atardecer']];
+let duoI=0;
+const cal=[
+['2026-12-11','Sonido oficial arriba + “mi aquí” en stories','Sin explicar nada: solo el sello y “¿Cuál es el tuyo?”','Bucle abierto'],
+['2026-12-12','Rodaje','Manifiesto, fotos de “Mi aquí” y la primera toma','Producción'],
+['2026-12-13','Story: “Mañana pasa algo”','La curiosidad prepara el lanzamiento','Bucle abierto'],
+['2026-12-14','Manifiesto “¡La vida es mejor, aquí!”','“Tu lugar también tiene una canción.”','Lanzamiento'],
+['2026-12-15','Sticker “Añade el tuyo”','La cadena empieza con el aquí de VINÍCIUS','Comunidad'],
+['2026-12-16','Carrusel “Mi aquí, por VINÍCIUS”','Él muestra el suyo; nadie lo pide','Modelado'],
+['2026-12-18','Tu aquí, en su voz #0','“El próximo podría ser el tuyo.”','Música'],
+['2026-12-21','Su aquí #1','Los primeros aquís de la comunidad, con permiso','Comunidad'],
+['2026-12-24','Nochebuena · 23:40 · casa','Una canción en casa, en toma única','Música'],
+['2026-12-28','Dúo de lugares #1','El primer aquí de la comunidad, cantado','Música'],
+['2026-12-31','23:59 → 00:00','La pieza principal: el año cambia a mitad del coro','Principal'],
+['2027-01-04','Enero · Ir','Lunes: dúo · miércoles: su aquí · viernes: así nace','Mes'],
+['2027-01-12','Se abre “La vida es mejor cuando…”','Las frases de la comunidad empiezan a ser letra','Comunidad'],
+['2027-02-01','Febrero · Cantar juntos','Así nace cada viernes, con cada frase acreditada','Mes'],
+['2027-02-13','8 Freedom Festival, Calle 8','Escenario de artistas locales: posible toma en el lugar (por verificar)','Oportunidad'],
+['2027-02-28','Estreno digital','Videoclip hecho con videos de la comunidad + IG Live desde su aquí','Estreno']];
+const toDate=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const dLabel=d=>new Intl.DateTimeFormat('es',{weekday:'short',day:'numeric',month:'short'}).format(d).replace(/\./g,'');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function drawCal(){
+const now=new Date();const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+let next=null;
+document.getElementById('cal').innerHTML=cal.map(([ds,t,h,s])=>{
+const d=toDate(ds);const diff=Math.round((d-t0)/864e5);
+let cls=diff<0?'past':diff===0?'today':'';
+if(s==='Oportunidad')cls+=' opp';if(s==='Mes')cls+=' month';
+if(diff>=0&&!next&&s!=='Mes')next={d:diff,t};
+const tag=diff===0?'Hoy':s;
+return `<li class="${cls}"><span class="d">${esc(dLabel(d))}</span><span><span class="t">${esc(t)}</span><br><span class="h">${esc(h)}</span></span><span class="s">${esc(tag)}</span></li>`}).join('');
+const nc=document.getElementById('nextCount'),nl=document.getElementById('nextLabel'),nw=document.getElementById('nextWhat');
+if(next){nc.textContent=next.d===0?'Hoy':next.d===1?'Mañana':next.d+' días';nl.textContent=next.d===0?'Hoy toca':'Falta para';nw.textContent=next.t}
+else{nc.textContent='Fin';nl.textContent='La campaña terminó';nw.textContent='Gracias por cada aquí'}
+}
+function tick(){
+const t=fmt(myTz).split(':');
+document.getElementById('myTime').innerHTML=`${t[0]}<span class="colon">:</span>${t[1]}`;
+document.getElementById('myCity').textContent=cityName(myTz);
+const a=duos[duoI%duos.length];
+document.getElementById('duoA').innerHTML=`${esc(a[0])} <small>${fmt(a[1])}</small>`;
+document.querySelector('.half.top .who').textContent=a[2]+' · propuesto por la comunidad';
+document.getElementById('duoB').innerHTML=`Miami <small>${fmt('America/New_York')}</small>`;
+document.getElementById('clocks').innerHTML=[[cityName(myTz)+' (tú)',myTz,1],...markets].map(([c,tz,m])=>`<div class="clock${m?' mine':''}"><div class="c">${esc(c)}</div><div class="k">${fmt(tz)}</div></div>`).join('');
+const now=new Date();const ny=new Date(2027,0,1)-now;
+const el=document.getElementById('ny');
+if(ny>0){const d=Math.floor(ny/864e5),h=Math.floor(ny/36e5)%24,m=Math.floor(ny/6e4)%60;el.textContent=`${d}d ${pad(h)}h ${pad(m)}m`}else{el.textContent='¡Feliz 2027!'}
+}
+drawCal();tick();
+setInterval(tick,15000);
+setInterval(()=>{duoI++;tick()},6000);
+setInterval(drawCal,3600000);
+const sc=document.getElementById('steps');
+const go=dir=>{const w=sc.querySelector('.step').offsetWidth+20;sc.scrollBy({left:dir*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(-1));
+document.getElementById('nextBtn').addEventListener('click',()=>go(1));
+sc.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+}
+</script>
+</body>
+</html>
