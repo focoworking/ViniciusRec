@@ -38,6 +38,7 @@ Respuestas cortas, simples, como para un niño (o "cavernícola"). Resolver sin 
 | Paleta (única) | Rojo `#FF3500` · Negro `#101113` · Blanco `#FFFFFF`. Máx. 3 por pieza. Paleta cálida "Luz y Sombra" **descartada**. |
 | Contraste | Sobre rojo: texto negro siempre; blanco solo en titulares grandes (≥ 44 px). |
 | Tipografía | Provisional (OFL): **Anton** titulares en mayúsculas · **Inter** información · **Caveat** una línea manuscrita (letras, firma, frases de la comunidad). Pendiente de aprobación. |
+| Ilustración en fresco (aprobada 2026-12-11) | Sub-línea solo para ilustración. Base: Blanco cal `#F3EEE4` · Negro vid `#1E1C1A` · Bermellón `#D9472B` (el rojo de marca hecho pigmento). Apoyos de tierra: Ocre `#C9973F` · Siena `#9C4A2F` · Tierra verde `#7C8A6A` · Azul cal `#4F6E8F` · Gris piedra `#8A847A`. Regla: 1 base + máx. 2 apoyos por ilustración; textura de cal, grano, bordes irregulares, sin degradados digitales. Tipografía, sello e isotipo siempre en rojo/negro/blanco puros de marca encima. |
 | Isotipo | Chevron angular superior + triángulo inferior alargado. Solo archivo maestro; blanco sobre rojo. No redibujar. |
 | Fotografía | Originales íntegros: sin retoque facial, gestos, filtros, recoloreado ni IA generativa. Luz natural, contraste medio-alto, pieles intactas. |
 | Composición | Editorial musical, aire, jerarquía, línea póster: rojo + texto negro alineado a la izquierda. |
@@ -86,6 +87,7 @@ El conjunto se llama **AGENCIA** (antes "Modo FOCOw"). Skill maestro: `.claude/s
 - 2026-12-11: creación de memoria, equipo y skill a partir del brief y el deck.
 - 2026-12-11: paleta única rojo/negro/blanco; cálida descartada.
 - 2026-12-11: propuesta "Aquí, ahora" (música primero).
+- 2026-12-11: paleta de ilustración en fresco aprobada (§4).
 - 2026-12-11: calendario movido a hoy (11 dic); página viva publicada; preferencia de comunicación simple guardada.
 - 2026-12-11: campaña renombrada a **LA VIDA ES MEJOR, AQUÍ** (portada: "¡La vida es mejor, aquí!"), hashtag `#LaVidaEsMejorAqui`, frase de letra "La vida es mejor cuando…".
 - 2026-12-11: "Modo FOCOw" pasa a llamarse **AGENCIA**; nuevo departamento Oportunidades Miami; campaña ajustada a construcción digital (sin shows).
