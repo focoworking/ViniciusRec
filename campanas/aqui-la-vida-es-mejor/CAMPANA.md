@@ -18,7 +18,7 @@ Todos tenemos un lugar donde la vida se siente mejor: el café de las 7, la vent
 | Filosofía Here & Now (presencia, alegría) | El tema: la vida buena pasa aquí y ahora |
 | Campaña 04 "Aquí la vida es mejor" | El nombre y la pregunta a la comunidad |
 | Toma única "Aquí, ahora" + sello lugar/hora | Paso 2: **VINÍCIUS va** |
-| "¿Dónde canto?" | Paso 1: **Comparte tu aquí** |
+| "¿Dónde canto?" | Paso 1: **¿Dónde es tu aquí?** |
 | Behind the song | Serie **Así nace**: la composición de la canción colectiva |
 | KHLOE y catálogo | Canciones de las tomas únicas |
 | Manifiesto "Todavía hay vida por vivir" | Cierre del 31 dic y espíritu de la campaña |
@@ -29,7 +29,7 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 ## 3. Mecánica: 3 pasos
 | Paso | Qué hace la gente | Qué hace VINÍCIUS |
 |---|---|---|
-| **01 · CUENTA TU AQUÍ** | Graba su lugar favorito **con el sonido oficial de VINÍCIUS** (Reels/TikTok) y `#AquiLaVidaEsMejor`, o usa el sticker "Añade el tuyo". Cada video hace sonar la canción. | Abre la cadena con su propio aquí y responde a los aportes. |
+| **01 · ¿DÓNDE ES TU AQUÍ?** | Comparte su lugar favorito en video **con el sonido oficial de VINÍCIUS** (Reels/TikTok) y `#AquiLaVidaEsMejor`, o en el sticker "Añade el tuyo". Cada video hace sonar la canción. | Abre la cadena con su propio aquí y responde a los aportes. |
 | **02 · TU AQUÍ, EN SU VOZ** | Aparece primero: su lugar se convierte en escenario. | Va a cantar ahí en una toma única. Si está lejos: **Dúo de lugares** (ver §4). |
 | **03 · TU FRASE, NUESTRA CANCIÓN** | Completa la frase "Aquí la vida es mejor cuando…" y aporta sus videos. | Compone la canción con esas frases, en abierto. El **videoclip oficial se monta solo con videos de la comunidad**. Estreno el 28 feb con créditos. |
 
@@ -39,7 +39,7 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 | Formato | Descripción | Duración |
 |---|---|---|
 | **Sello** | Tarjeta roja de 2 s: `LUGAR · HH:MM · CIUDAD` en Anton negro. Opcional: "Propuesto por @usuario" (con permiso). | 2 s |
-| **VINÍCIUS va** | Toma única en el lugar, sonido directo, sin playback. 0–2 s sello · 2–50 s canción · 50–55 s tarjeta "Comparte tu aquí". | 55 s · 9:16 (+16:9 YouTube) |
+| **VINÍCIUS va** | Toma única en el lugar, sonido directo, sin playback. 0–2 s sello · 2–50 s canción · 50–55 s tarjeta "¿Cuál es tu aquí?". | 55 s · 9:16 (+16:9 YouTube) |
 | **Dúo de lugares** | Para aportes de otros países: pantalla dividida con el video que manda la persona de su lugar (arriba) y VINÍCIUS cantando en el suyo (abajo). Sello doble: `QUITO 18:20 / MIAMI 18:20`. | 45–55 s · 9:16 |
 | **Su aquí** | Carrusel con 5–8 aportes de la comunidad, con permiso. La foto original va intacta, con el sello abajo. | 4:5 |
 | **Así nace** | VINÍCIUS al piano o la guitarra prueba frases de la comunidad en la letra. | 30–60 s · 9:16 |
@@ -47,6 +47,31 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 
 ### Sonido oficial
 Antes del 14 dic, subir a Instagram y TikTok un fragmento de 30 s de `[CANCIÓN A]` como audio oficial ("VINÍCIUS · Aquí la vida es mejor"). Todo el contenido de la campaña lo usa, para que los fans lo reutilicen.
+
+## 4b. Lenguaje de invitación (nunca imperativo)
+La campaña **invita, no ordena**. Ningún copy, VO o tarjeta usa imperativos ("comparte", "graba", "escribe", "escucha", "sígueme"). El único texto imperativo admitido es el nombre nativo del sticker de Instagram ("Añade el tuyo"), que no se puede cambiar.
+
+| Herramienta | Cómo se usa | Ejemplo |
+|---|---|---|
+| Pregunta abierta | En lugar de pedir, se pregunta | "¿Cuál es tu aquí?" |
+| Presuposición | Se da por hecho que la persona ya tiene un aquí y que va a pasar | "Cuando tu lugar suene en mi voz, vas a reconocerlo." |
+| Nosotros inclusivo | La campaña es de todos | "Los aquís se están juntando en #AquiLaVidaEsMejor." |
+| Proyección a futuro | Se muestra lo que puede pasar | "Tu frase podría estar en la canción." |
+| Modelado | VINÍCIUS muestra el suyo primero, sin pedir nada | Carrusel "Mi aquí" |
+| Bucle abierto | Se genera curiosidad por lo que viene | "El lunes cantamos en un lugar que alguien nos contó." |
+| Lenguaje sensorial | Se activa el recuerdo propio | "El olor del café de las 7." |
+| Prueba social real | Se muestra que otros participan, **solo con datos reales** | "Ya llegaron aquís desde Quito y Bogotá." |
+
+| Antes (imperativo) | Ahora (invitación) |
+|---|---|
+| Comparte tu aquí | ¿Cuál es tu aquí? |
+| Usa el hashtag | Los aquís se están juntando en #AquiLaVidaEsMejor |
+| Cuéntame dónde es tu aquí. Voy a ir a cantarlo. | Tu lugar también tiene una canción. Me encantaría ir a cantarla. |
+| Escúchala completa | La versión completa vive en el link de la bio |
+| Escríbelo abajo | Hay frases que solo tú puedes escribir |
+| Etiqueta a alguien | Seguro alguien te viene a la mente |
+
+**Límite ético:** sin urgencia falsa, sin cifras infladas y sin prueba social inventada. La persuasión se apoya en lo verdadero.
 
 ## 5. Calendario por fases
 | Fase | Fechas | Objetivo | Hito |
@@ -77,14 +102,14 @@ Antes del 14 dic, subir a Instagram y TikTok un fragmento de 30 s de `[CANCIÓN 
 | 0–3 | Sello rojo: `CAFÉ DE LA ESQUINA · 07:02 · MIAMI` → VINÍCIUS con un café, sonríe a cámara. | "Aquí la vida es mejor." |
 | 3–15 | Tomas reales y cortas, cada una con su sello: ventana del bus, cocina con alguien cantando mal, parque con un balón. | "En el café de siempre. En la ventana del bus. En la cocina cuando alguien canta mal." |
 | 15–25 | VINÍCIUS toma la guitarra en uno de esos lugares y canta un fragmento en directo. | "No hace falta irse lejos. Pasa aquí. Pasa ahora." |
-| 25–35 | Tarjeta roja: **COMPARTE TU AQUÍ** + `#AquiLaVidaEsMejor` | "Cuéntame dónde es tu aquí. Voy a ir a cantarlo." |
+| 25–35 | Tarjeta roja: **¿CUÁL ES TU AQUÍ?** + `#AquiLaVidaEsMejor` | "Tu lugar también tiene una canción. Me encantaría ir a cantarla." |
 
-**Caption**: ¿Dónde es tu aquí? 📍 Comparte tu lugar favorito con lugar y hora usando #AquiLaVidaEsMejor. Voy a ir a cantarlo. Y con todos sus momentos vamos a escribir una canción. #VINICIUS
+**Caption**: Hay un lugar donde la vida se siente mejor, y seguro ya estás pensando en el tuyo 📍 Los aquís se están juntando en #AquiLaVidaEsMejor. Cuando tu lugar suene en mi voz, vas a reconocerlo. Y con todos esos momentos nace una canción. #VINICIUS
 **Hooks para test**: A) "Aquí la vida es mejor." con el sello · B) "Dime tu lugar favorito y voy a cantar ahí." · C) arranca directo con el fragmento cantado.
 
 ### D2 · Mar 15 dic · STORIES "AÑADE EL TUYO"
 - **Story 1**: plantilla con el sello rojo y la pregunta **MI AQUÍ 📍** como sticker "Añade el tuyo". VINÍCIUS sube primero su foto `[REAL]`.
-- **Story 2**: "Así funciona": 1 comparte · 2 voy · 3 cantamos juntos.
+- **Story 2**: "Así funciona": tu aquí · mi voz · nuestra canción.
 - Se repite el sticker cada lunes.
 
 ### D3 · Mié 16 dic · CARRUSEL "MI AQUÍ, POR VINÍCIUS" (6 slides)
@@ -92,10 +117,10 @@ Antes del 14 dic, subir a Instagram y TikTok un fragmento de 30 s de `[CANCIÓN 
 |---|---|
 | 1 (rojo) | **MI AQUÍ** · por VINÍCIUS |
 | 2–5 | 4 lugares reales del artista `[REAL]`, cada foto con sello y una línea manuscrita (por qué) |
-| 6 (rojo) | **¿Y EL TUYO?** · Compártelo con #AquiLaVidaEsMejor |
+| 6 (rojo) | **¿Y EL TUYO?** · Los aquís se juntan en #AquiLaVidaEsMejor |
 
 ### D4 · Vie 18 dic · VINÍCIUS VA #0 · "EL PRIMERO ES MÍO"
-Toma única en el lugar favorito del artista, para mostrar qué pasará con los lugares de la gente. Sello: `[LUGAR] · [HORA] · [CIUDAD]`. Cierre: "El próximo es el tuyo." **KPI**: retención completa · clics a la canción.
+Toma única en el lugar favorito del artista, para mostrar qué pasará con los lugares de la gente. Sello: `[LUGAR] · [HORA] · [CIUDAD]`. Cierre: "El próximo podría ser el tuyo." **KPI**: retención completa · clics a la canción.
 
 ### D5 · Lun 21 dic · SU AQUÍ #1 (carrusel)
 De 5 a 8 aportes de la comunidad, todos con permiso escrito. **Si hay menos de 5 aportes autorizados, se pospone al 23 y se refuerza el sticker.** Nunca se rellena con aportes inventados.

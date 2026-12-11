@@ -39,7 +39,7 @@ Documento completo: `campanas/aqui-la-vida-es-mejor/CAMPANA.md` · Presentación
 | Video | Sony α7 III / α7R III, 35 mm, toma única, sonido directo, sin playback. Subtítulos Inter SemiBold blanco. |
 
 ## 5. Tono de voz
-Cercano, breve, alegre, cotidiano, concreto. Imágenes reales antes que frases. **Prohibido**: sermones, frases motivacionales ("tú puedes", "sé feliz"), positividad forzada, lujo, lenguaje corporativo, temas negativos.
+Cercano, breve, alegre, cotidiano, concreto. Imágenes reales antes que frases. **Invitar, nunca ordenar**: cero imperativos en copys, VO y tarjetas. Herramientas: pregunta abierta, presuposición, nosotros inclusivo, proyección a futuro, modelado, bucle abierto, lenguaje sensorial y prueba social real (ver `CAMPANA.md` §4b). Sin urgencia falsa ni datos inflados. **Prohibido**: sermones, frases motivacionales ("tú puedes", "sé feliz"), positividad forzada, lujo, lenguaje corporativo, temas negativos.
 
 ## 6. Especificaciones técnicas
 - IG 4:5: maestro 4096×5120 → 1080×1350 · 9:16: 1080×1920 · 16:9: 1920×1080 / 3840×2160 · Portada: 3000×3000.
@@ -80,5 +80,6 @@ Skill maestro: `.claude/skills/modo-focow-vinicius/SKILL.md`.
 - 2026-12-11: creación de memoria, equipo y skill a partir del brief y el deck.
 - 2026-12-11: paleta única rojo/negro/blanco; cálida descartada.
 - 2026-12-11: propuesta "Aquí, ahora" (música primero).
+- 2026-12-11: tono de invitación sin imperativos (técnicas de comunicación persuasiva ética).
 - 2026-12-11: fan protagonista, VINÍCIUS referente; sonido oficial y videoclip de la comunidad.
 - 2026-12-11: **giro**: todo en español, enfoque 100 % positivo, una sola campaña de comunidad: AQUÍ LA VIDA ES MEJOR. Temporada emocional y piezas de "Acompañar" archivadas.
