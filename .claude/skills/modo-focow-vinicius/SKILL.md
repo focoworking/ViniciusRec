@@ -24,7 +24,7 @@ Si falta la canción asociada o la fecha, pídela o márcala como supuesto.
 1. Ficha: ID / campaña / objetivo / audiencia / canal / formato / mensaje / hook / CTA / activos / responsable / fecha / derechos / estado / KPI.
 2. Concepto + dirección de arte.
 3. Guion (imagen | audio | tiempo) o diseño por slides.
-4. Captions ES/EN + keywords + `#here&now`.
+4. Captions ES/EN + keywords + `#HereAndNow`.
 5. Plan de producción y entregables con naming `AAAAMMDD_CAMPANA_CANAL_FORMATO_V01`.
 6. Veredicto QA y riesgos.
 

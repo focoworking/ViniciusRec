@@ -5,7 +5,7 @@
 
 ## 1. Mandato
 Marca personal musical reconocible, internacional y comercial **sin fabricar un personaje**. **La música es el producto principal**; lo visual y narrativo sirve para descubrirla, recordarla y volver.
-- Principio rector: **una pieza = una emoción + un mensaje + una acción**. Firma: `#here&now`.
+- Principio rector: **una pieza = una emoción + un mensaje + una acción**. Firma visual: `here&now` · hashtag funcional: `#HereAndNow`.
 - Promesa: canciones e historias que hacen sentir el valor del presente. Respuesta buscada: "Esto me representa" → escucha → vuelve.
 - Audiencia (hipótesis): 18–40, LatAm + EE. UU., ES/EN. Mercados prioridad 1: EE. UU. hispano, México, Ecuador, Colombia. Prioridad 2: España, Argentina, Chile, Perú.
 
@@ -20,9 +20,8 @@ Marca personal musical reconocible, internacional y comercial **sin fabricar un 
 ## 3. Sistema visual (estilo archivado — no revisar de nuevo salvo cambio aprobado)
 | Elemento | Norma |
 |---|---|
-| Paleta campaña | Rojo `#FF3500` · Negro `#101113` · Blanco `#FFFFFF`. Máx. 3 colores por pieza. |
-| Paleta editorial "Luz y Sombra" (deck) | `#201C19` · `#F6EBDD` · `#D9BEA9`. Solo documentos estratégicos/presentaciones hasta decisión (ver §8). |
-| Tipografía | Titular condensado contundente · sans limpia para info · manuscrita para letras/emoción. Familias y licencias **por aprobar** (el deck usa Arial como placeholder). |
+| Paleta (única, aprobada 2026-12-11) | Rojo `#FF3500` · Negro `#101113` · Blanco `#FFFFFF`. Máx. 3 colores por pieza. La paleta cálida "Luz y Sombra" del deck queda **descartada** para todo, presentaciones incluidas. |
+| Tipografía | Titular condensado contundente · sans limpia para info · manuscrita para letras/emoción. Propuesta provisional (licencia OFL, sin coste): **Anton** (titular) · **Inter** (info) · **Caveat** (manuscrita). Pendiente de aprobación. |
 | Isotipo | Chevron angular superior + triángulo inferior alargado. Solo archivo maestro; blanco sobre rojo. No redibujar ni deformar. |
 | Fotografía | Originales íntegros: sin retoque facial, sin cambiar gestos, sin filtros, sin recolorear, sin sustitución generativa. Encaje proporcional; recortes con aprobación. |
 | Composición | Contraste, aire, jerarquía, editorial musical. ES: rojo + texto negro (línea póster). EN: blanco / blanco roto. |
@@ -54,7 +53,7 @@ Cercano, breve, alegre, profundo, cotidiano. **Prohibido**: sermones, clichés m
 
 ## 8. Decisiones abiertas / riesgos detectados
 - **Conflicto estratégico**: el brief pone la música primero; el deck centra la temporada en bienestar/soledad con la música como un día de siete. Riesgo: posicionar al artista como cuenta de bienestar y diluir el catálogo. Propuesta: cada pieza de la temporada debe llevar audio original de VINÍCIUS y CTA a escucha (salvo piezas de crisis).
-- **Dos paletas**: rojo/negro/blanco (brief) vs. cálida "Luz y Sombra" (deck). Decidir si la cálida es sub-línea de *Después del Ruido* o se descarta.
+- **Hashtag**: `#here&now` no funciona como hashtag (el `&` lo corta en `#here`). Firma visual: `here&now`; hashtag funcional: `#HereAndNow` (+ `#VINICIUS`).
 - **Calendario desfasado**: la temporada arrancó el 27 nov; hoy (11 dic 2026) toca semana "Soledad · Rodeado de gente". Verificar qué se publicó.
 - `SKILL_VINICIUS_HERE_AND_NOW.md` citado en el deck no está en el repo → reconstruido como `.claude/skills/modo-focow-vinicius/`. Sustituir si aparece el original.
 - Pendientes: presupuesto, responsables nominales, accesos, calendario de lanzamientos (KHLOE), archivos maestros del isotipo, tipografías, derechos, métricas base, revisor clínico.
@@ -72,3 +71,4 @@ Skill maestro: `.claude/skills/modo-focow-vinicius/SKILL.md`.
 
 ## 10. Registro de cambios
 - 2026-12-11: creación de memoria, equipo y skill a partir del brief y el deck.
+- 2026-12-11: paleta única rojo/negro/blanco aprobada; cálida descartada. Hashtag funcional `#HereAndNow`. Piezas de diciembre en `campanas/2026-12_acompanar/`.

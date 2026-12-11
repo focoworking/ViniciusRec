@@ -12,6 +12,6 @@ Entrega por pieza
 - Guion/caption con una emoción, un mensaje y un CTA.
 - Versión EN adaptada (no traducida) cuando aplique.
 - Palabras clave naturales para social SEO en voz, subtítulo y caption.
-- Cierre con `#here&now`.
+- Cierre con firma `here&now` y hashtag funcional `#HereAndNow`.
 
 Temas sensibles: lenguaje de esperanza realista, sin métodos, culpa ni romanticización; incluir recurso de ayuda verificado del país.
