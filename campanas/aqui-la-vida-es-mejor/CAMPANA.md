@@ -6,7 +6,9 @@ Estado: **V01 · para aprobación creativa y del artista**
 ---
 
 ## 1. La idea en una línea
-> **Tu momento puede convertirse en canción.**
+> **Tú eres la historia. Él pone la música.**
+
+**Principio rector (2026-12-11):** el fan es el protagonista y se adueña de la campaña. VINÍCIUS es el referente que escucha, canta y une. Su música es la banda sonora de cada historia: así la comunidad crece y la canción suena en cada aporte.
 
 Todos tenemos un lugar donde la vida se siente mejor: el café de las 7, la ventana del bus, la cocina cuando alguien canta mal. Casi nunca lo contamos. VINÍCIUS invita a compartirlo, va a cantar ahí y, con los momentos de todos, escribe una canción.
 
@@ -27,9 +29,9 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 ## 3. Mecánica: 3 pasos
 | Paso | Qué hace la gente | Qué hace VINÍCIUS |
 |---|---|---|
-| **01 · COMPARTE TU AQUÍ** | Sube foto o video de su lugar o momento favorito con lugar + hora, en el sticker "Añade el tuyo" o con `#AquiLaVidaEsMejor`. | Abre la cadena con su propio aquí y responde a los aportes. |
-| **02 · VINÍCIUS VA** | Ve su lugar convertido en escenario. | Va a cantar ahí en una toma única. Si está lejos: **Dúo de lugares** (ver §4). |
-| **03 · LA CANCIÓN DE TODOS** | Completa la frase "Aquí la vida es mejor cuando…". | Compone una canción con esas frases, en abierto, y la estrena el 28 feb con los créditos de la comunidad. |
+| **01 · CUENTA TU AQUÍ** | Graba su lugar favorito **con el sonido oficial de VINÍCIUS** (Reels/TikTok) y `#AquiLaVidaEsMejor`, o usa el sticker "Añade el tuyo". Cada video hace sonar la canción. | Abre la cadena con su propio aquí y responde a los aportes. |
+| **02 · TU AQUÍ, EN SU VOZ** | Aparece primero: su lugar se convierte en escenario. | Va a cantar ahí en una toma única. Si está lejos: **Dúo de lugares** (ver §4). |
+| **03 · TU FRASE, NUESTRA CANCIÓN** | Completa la frase "Aquí la vida es mejor cuando…" y aporta sus videos. | Compone la canción con esas frases, en abierto. El **videoclip oficial se monta solo con videos de la comunidad**. Estreno el 28 feb con créditos. |
 
 **Recompensa**: que tu momento sea cantado, que tu frase esté en la letra y que tu nombre esté en los créditos. Sin premios ni sorteos: es una selección editorial, así que no hacen falta bases legales.
 
@@ -42,6 +44,9 @@ Fuera: duelo, soledad, crisis, temporada emocional, contenido en inglés.
 | **Su aquí** | Carrusel con 5–8 aportes de la comunidad, con permiso. La foto original va intacta, con el sello abajo. | 4:5 |
 | **Así nace** | VINÍCIUS al piano o la guitarra prueba frases de la comunidad en la letra. | 30–60 s · 9:16 |
 | **Stories diarias** | Sticker "Añade el tuyo", respuestas, encuestas ("¿Dónde voy esta semana?"), caja "Aquí la vida es mejor cuando…". | — |
+
+### Sonido oficial
+Antes del 14 dic, subir a Instagram y TikTok un fragmento de 30 s de `[CANCIÓN A]` como audio oficial ("VINÍCIUS · Aquí la vida es mejor"). Todo el contenido de la campaña lo usa, para que los fans lo reutilicen.
 
 ## 5. Calendario por fases
 | Fase | Fechas | Objetivo | Hito |
@@ -129,7 +134,7 @@ Cada respuesta se registra en una hoja con estos campos: usuario, fecha, captura
 ## 10. Medición
 | Objetivo | Indicador |
 |---|---|
-| Comunidad | Aportes (sticker + hashtag), respuestas a stories, comentarios con historias, frases recibidas, usuarios que vuelven |
+| Comunidad | **Videos con el sonido oficial** (KPI principal), aportes (sticker + hashtag), respuestas a stories, comentarios con historias, frases recibidas, usuarios que vuelven |
 | Música | Clics a la canción, guardados, oyentes (Spotify for Artists), retención completa de las tomas |
 | Marca | Búsquedas de "VINÍCIUS", seguidores nuevos/alcance |
 

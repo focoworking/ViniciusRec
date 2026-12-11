@@ -12,8 +12,8 @@ Marca personal musical reconocible y comercial **sin fabricar un personaje**. **
 
 ## 2. Campaña única vigente: AQUÍ LA VIDA ES MEJOR (14 dic 2026 – 28 feb 2027)
 Documento completo: `campanas/aqui-la-vida-es-mejor/CAMPANA.md` · Presentación: https://claude.ai/artifact/HRGvreuro1pJZdEu2kRoEr
-- **Promesa**: *Tu momento puede convertirse en canción.*
-- **Mecánica en 3 pasos**: 1) **Comparte tu aquí** (foto/video de tu lugar o momento favorito + lugar + hora, sticker "Añade el tuyo" y `#AquiLaVidaEsMejor`) · 2) **VINÍCIUS va** (canta en ese lugar, en una toma, con el sello rojo) · 3) **La canción de todos** (frases de la comunidad se vuelven letra; estreno + encuentro el 28 feb).
+- **Promesa**: *Tú eres la historia. Él pone la música.* El **fan es el protagonista** y dueño de la campaña; VINÍCIUS es el referente que escucha, canta y une. Su música es la banda sonora de cada aporte (sonido oficial en Reels/TikTok).
+- **Mecánica en 3 pasos**: 1) **Cuenta tu aquí** (video de tu lugar con el sonido oficial + `#AquiLaVidaEsMejor` o sticker "Añade el tuyo") · 2) **Tu aquí, en su voz** (VINÍCIUS canta en tu lugar o en Dúo; el fan aparece primero) · 3) **Tu frase, nuestra canción** (frases de fans = letra; videoclip oficial hecho con videos de la comunidad; estreno 28 feb).
 - **Fases**: DIC Invitar · ENE Ir · FEB Cantar juntos.
 - **Dispositivo visual**: sello rojo de 2 s → `LUGAR · HH:MM · CIUDAD` (Anton negro sobre `#FF3500`), opcional "Propuesto por @usuario" con permiso.
 - Hashtag único: `#AquiLaVidaEsMejor` (sin tilde para no partir la búsqueda) + `#VINICIUS`.
@@ -80,4 +80,5 @@ Skill maestro: `.claude/skills/modo-focow-vinicius/SKILL.md`.
 - 2026-12-11: creación de memoria, equipo y skill a partir del brief y el deck.
 - 2026-12-11: paleta única rojo/negro/blanco; cálida descartada.
 - 2026-12-11: propuesta "Aquí, ahora" (música primero).
+- 2026-12-11: fan protagonista, VINÍCIUS referente; sonido oficial y videoclip de la comunidad.
 - 2026-12-11: **giro**: todo en español, enfoque 100 % positivo, una sola campaña de comunidad: AQUÍ LA VIDA ES MEJOR. Temporada emocional y piezas de "Acompañar" archivadas.
