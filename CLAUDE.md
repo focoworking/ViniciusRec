@@ -93,4 +93,5 @@ El conjunto se llama **AGENCIA** (antes "Modo FOCOw"). Skill maestro: `.claude/s
 - 2026-12-11: "Modo FOCOw" pasa a llamarse **AGENCIA**; nuevo departamento Oportunidades Miami; campaña ajustada a construcción digital (sin shows).
 - 2026-12-11: tono de invitación sin imperativos (técnicas de comunicación persuasiva ética).
 - 2026-12-11: fan protagonista, VINÍCIUS referente; sonido oficial y videoclip de la comunidad.
+- 2026-12-12: 9 ilustraciones en fresco de diciembre (`campanas/la-vida-es-mejor-aqui/ilustracion/diciembre/`, generador `generar.py`). Regla: en 9:16 el texto y el sello van dentro de la zona segura; en 4:5 la firma va arriba a la derecha.
 - 2026-12-11: **giro**: todo en español, enfoque 100 % positivo, una sola campaña de comunidad: LA VIDA ES MEJOR, AQUÍ. Temporada emocional y piezas de "Acompañar" archivadas.

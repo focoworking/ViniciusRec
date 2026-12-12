@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@600&family=Caveat:wght@700&display=swap">
+<style>html,body{margin:0;background:#F3EEE4}svg{display:block}</style></head><body>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg"><defs>
+<filter id="brush" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="fine" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="mottle"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.11  0 0 0 0 0.10  0 0 0 -1.4 0.95" result="m"/><feComposite in="m" in2="SourceGraphic" operator="in"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="5" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.11  0 0 0 0 0.10  0 0 0 -2.2 1.25"/></filter>
+</defs>
+<rect width="1080" height="1350" fill="#F3EEE4"/>
+<g filter="url(#brush)"><rect x="70" y="150" width="940" height="1080" fill="#D9472B"/></g>
+<g filter="url(#fine)">
+<path d="M210 1060 V700.0 A330.0 330.0 0 0 1 870 700.0 V1060 Z" fill="none" stroke="#F3EEE4" stroke-width="26"/><path d="M280 1060 V700.0 A260.0 260.0 0 0 1 800 700.0 V1060 Z" fill="none" stroke="#C9973F" stroke-width="26"/><path d="M350 1060 V700.0 A190.0 190.0 0 0 1 730 700.0 V1060 Z" fill="none" stroke="#9C4A2F" stroke-width="26"/><path d="M420 1060 V700.0 A120.0 120.0 0 0 1 660 700.0 V1060 Z" fill="none" stroke="#F3EEE4" stroke-width="26"/>
+<rect x="500" y="560" width="80" height="170" rx="40" fill="#1E1C1A"/>
+<path d="M470 680 c0 70 140 70 140 0" stroke="#1E1C1A" stroke-width="12" fill="none"/>
+<rect x="532" y="745" width="16" height="230" fill="#1E1C1A"/>
+<path d="M450 1000 h180" stroke="#1E1C1A" stroke-width="18" stroke-linecap="round"/>
+<rect x="70" y="1060" width="940" height="170" fill="#9C4A2F"/></g>
+<rect x="70" y="150" width="940" height="1080" fill="#1E1C1A" filter="url(#mottle)" opacity=".22" style="mix-blend-mode:multiply"/>
+<rect width="1080" height="1350" filter="url(#grain)" opacity=".55" style="mix-blend-mode:multiply"/>
+<g id="sello"><rect x="70" y="80" width="10" height="150" fill="#FF3500"/>
+<text x="100" y="160" font-family="Anton" font-size="64" fill="#101113">TU AQUÍ, EN SU VOZ</text>
+<text x="102" y="205" font-family="Inter" font-weight="600" font-size="28" letter-spacing="2" fill="#101113">#0 · MIAMI</text></g>
+<text x="70" y="1300" font-family="Caveat" font-weight="700" font-size="60" fill="#101113">El próximo podría ser el tuyo.</text>
+<text x="1010" y="62" text-anchor="end" font-family="Inter" font-weight="600" font-size="24" fill="#101113">VINÍCIUS · here&amp;now</text>
+</svg>
+<script>document.fonts.ready.then(()=>{for(const g of document.querySelectorAll('[id^=sello]')){const t=g.querySelectorAll('text');let w=0;t.forEach(e=>w=Math.max(w,e.getBBox().width));g.querySelector('rect').setAttribute('width',w+60)};document.body.dataset.ready=1})</script>
+</body></html>

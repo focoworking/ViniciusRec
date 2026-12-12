@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@600&family=Caveat:wght@700&display=swap">
+<style>html,body{margin:0;background:#F3EEE4}svg{display:block}</style></head><body>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><defs>
+<filter id="brush" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="fine" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="mottle"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.11  0 0 0 0 0.10  0 0 0 -1.4 0.95" result="m"/><feComposite in="m" in2="SourceGraphic" operator="in"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="5" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.11  0 0 0 0 0.10  0 0 0 -2.2 1.25"/></filter>
+</defs>
+<rect width="1080" height="1920" fill="#F3EEE4"/>
+<g filter="url(#brush)"><rect x="70" y="200" width="940" height="1560" fill="#D9472B"/></g><g transform="translate(135 200) scale(.75)"><g filter="url(#brush)"><rect x="70" y="200" width="940" height="1560" fill="#D9472B"/><path d="M220 1420 V740.0 A320.0 320.0 0 0 1 860 740.0 V1420 Z" fill="#F3EEE4"/></g>
+<g filter="url(#fine)"><path d="M220 1420 V740.0 A320.0 320.0 0 0 1 860 740.0 V1420 Z" fill="none" stroke="#1E1C1A" stroke-width="10" stroke-dasharray="34 22"/>
+<path d="M540 760 c-90 0 -150 70 -150 150 c0 110 150 260 150 260 s150 -150 150 -260 c0 -80 -60 -150 -150 -150Z" fill="#7C8A6A" stroke="#1E1C1A" stroke-width="9"/>
+<circle cx="540" cy="910" r="52" fill="#C9973F" stroke="#1E1C1A" stroke-width="8"/>
+<path d="M300 1500 q80 -60 160 0 t160 0 t160 0" stroke="#7C8A6A" stroke-width="16" fill="none" stroke-linecap="round"/></g></g>
+<rect x="70" y="200" width="940" height="1560" fill="#1E1C1A" filter="url(#mottle)" opacity=".22" style="mix-blend-mode:multiply"/>
+<rect width="1080" height="1920" filter="url(#grain)" opacity=".55" style="mix-blend-mode:multiply"/>
+<g id="sello"><rect x="110" y="290" width="10" height="150" fill="#FF3500"/>
+<text x="140" y="370" font-family="Anton" font-size="64" fill="#101113">MI AQUÍ</text>
+<text x="142" y="415" font-family="Inter" font-weight="600" font-size="28" letter-spacing="2" fill="#101113">Añade el tuyo</text></g>
+<text x="110" y="1530" font-family="Caveat" font-weight="700" font-size="60" fill="#101113">¿Cuál es el tuyo?</text>
+<text x="970" y="1526" text-anchor="end" font-family="Inter" font-weight="600" font-size="24" fill="#101113">VINÍCIUS · here&amp;now</text>
+</svg>
+<script>document.fonts.ready.then(()=>{for(const g of document.querySelectorAll('[id^=sello]')){const t=g.querySelectorAll('text');let w=0;t.forEach(e=>w=Math.max(w,e.getBBox().width));g.querySelector('rect').setAttribute('width',w+60)};document.body.dataset.ready=1})</script>
+</body></html>
