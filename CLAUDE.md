@@ -94,4 +94,5 @@ El conjunto se llama **AGENCIA** (antes "Modo FOCOw"). Skill maestro: `.claude/s
 - 2026-12-11: tono de invitación sin imperativos (técnicas de comunicación persuasiva ética).
 - 2026-12-11: fan protagonista, VINÍCIUS referente; sonido oficial y videoclip de la comunidad.
 - 2026-12-12: 9 ilustraciones en fresco de diciembre (`campanas/la-vida-es-mejor-aqui/ilustracion/diciembre/`, generador `generar.py`). Regla: en 9:16 el texto y el sello van dentro de la zona segura; en 4:5 la firma va arriba a la derecha.
+- 2026-12-19: revisado clip C0121 (toma única con guitarra, vertical, 2:55). Sirve. Problemas: archivo a 720p comprimido (falta el original del α7), audio saturado (+0,7 dBTP) → normalizar a −14 LUFS / −1,5 dBTP; logo de Adidas en la gorra (evitar en pauta); no se ve el lugar. Demo de Reel de 30 s en `campanas/la-vida-es-mejor-aqui/video/`.
 - 2026-12-11: **giro**: todo en español, enfoque 100 % positivo, una sola campaña de comunidad: LA VIDA ES MEJOR, AQUÍ. Temporada emocional y piezas de "Acompañar" archivadas.
